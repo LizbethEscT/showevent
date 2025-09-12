@@ -1,4 +1,5 @@
 import React from 'react';
+import "./css/card.css"
 
 const CardProducto = ({ producto, onAddToCart, pagina,  onSelect }) => {
   return (
@@ -12,19 +13,19 @@ const CardProducto = ({ producto, onAddToCart, pagina,  onSelect }) => {
         <h3 className="product-card-name">{producto.nombre}</h3>
         <p className="product-card-description">{producto.descripcion}</p>
         <div className="product-card-actions">
-          <span className="product-card-price">
+          <span className="product-card-price precio">
             ${producto.precio.toFixed(2)}
           </span>
           {/* Solo mostramos el botón "Seleccionar" si NO estamos en catálogo */}
           {pagina !== "catalogo" && (
-            <button onClick={() => onSelect(producto)}>Seleccionar</button>
+            <button className='botones precio' onClick={() => onSelect(producto)}>Seleccionar</button>
           )}
 
           {/* Solo mostramos el botón "Añadir al Carrito" si NO estamos en reserva */}
           {pagina !== "reserva" && (
             <button
               onClick={() => onAddToCart(producto)}
-              className="add-to-cart-button"
+              className="add-to-cart-button precio botones"
             >
               Añadir al Carrito
             </button>

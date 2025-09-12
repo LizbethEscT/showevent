@@ -126,9 +126,16 @@ h1,h2, h3 {
     cursor: pointer;
 }
 .navegador_enlaces{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+@media (min-width: 768px) {
+   .navegador_enlaces{
     display: flex;
     
 
+}
 }
 .navegador_enlaces a:hover {
     background-color: var(--secundario);
@@ -137,6 +144,11 @@ h1,h2, h3 {
     font-weight: 700;
     cursor: pointer;
     
+
+}
+.navegador_enlaces a{
+    text-align: center;
+    margin: 1rem;
 
 }
 @media (min-width: 768px) {
@@ -233,10 +245,11 @@ aside {
 }
 
 /**************formulario****************/
-.flex {
-    display: flex;
-}
 
+.flexible{
+     display: flex;
+     margin-top: 4rem;
+}
 .seccion-formulario {
     justify-content: center;
     

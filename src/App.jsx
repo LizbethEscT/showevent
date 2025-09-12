@@ -12,6 +12,7 @@ import OrderList from "./components/OrdersList";
 import FormularioCatalogo from "./components/FormularioCatalogo";
 
 
+
 function App() {
   const [pagina, setPagina] = useState("inicio"); 
   const [activo, setActivo] = useState('activo')
@@ -41,6 +42,7 @@ function App() {
       />
       <main>
         {pagina === "inicio" && <ContenidoPrincipal />}
+        {pagina === "contacto" && <Formulario />}
         {pagina === "catalogo" && (
           <ListaProductos onAddToCart={handleAddToCart} pagina={pagina}/>
         )}

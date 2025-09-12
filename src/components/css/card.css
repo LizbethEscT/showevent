@@ -107,3 +107,36 @@ h3 {
 .cart-item-details{
     width: 25rem;
 }
+/*product-card-content*/
+.product-card-content{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.product-card-actions{
+    display: flex;
+    flex-direction: column;
+    
+    margin: 0 auto;
+}
+.precio{
+    margin: 1rem;
+    padding: 1rem;
+    
+}
+.botones{
+    background-color: var(--secundario);
+    border: none;
+    border-radius: .5rem;
+    color: var(--primario);
+    font-weight: 900;
+
+
+}
+.botones:hover{
+    cursor: pointer;
+    color: var( --blanco);
+}
+.cart-empty{
+    text-align: center;
+}

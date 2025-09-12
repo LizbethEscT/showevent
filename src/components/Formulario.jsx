@@ -88,7 +88,7 @@ const Formulario = () => {
 
     return (
         <>
-            <section className="seccion-formulario flex">
+            <section className="seccion-formulario flexible contenedor">
                 <form className="seccion-formulario-prioncipal" onSubmit={handleSubmit}>
                     <fieldset className="formulario">
                         <legend>contacto</legend>
