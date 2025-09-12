@@ -22,6 +22,7 @@ const Header = ({ setPagina, setActivo, activo, cartItems }) => {
           <a onClick={() => { setPagina("catalogo"); setActivo('catalogo') }} className={activo === 'catalogo' ? 'activo' : ''}>Catálogo</a>
           <a onClick={() => { setPagina("nosotros"); setActivo('nosotros') }} className={activo === 'nosotros' ? 'activo' : ''}>Sobre nosotros</a>
           <a onClick={() => { setPagina("contacto"); setActivo('contacto') }} className={activo === 'contacto' ? 'activo' : ''}>Contacto</a>
+          <a onClick={function () { setPagina('reserva'); setActivo('reserva') }} className={activo === 'reserva' ? 'activo' : ''}>Reserva</a>
           <a
             onClick={() => { setPagina("carrito"); setActivo("carrito"); }}
             className={`${activo === "carrito" ? "activo" : ""} ${cartItems.length > 0 ? "con-items" : ""}`}

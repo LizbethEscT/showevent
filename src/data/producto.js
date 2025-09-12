@@ -1,58 +1,47 @@
-[
+const catalogo = [
+    
     {
-        "id": "prod001",
+        "id": 1,
         "nombre": "Comida 🍽️",
         "precio": 79.99,
-        "descripcion": "buffet, bocaditos, cena formal o catering.",
-        "stock" : 15,
         "imagen": "https://placehold.co/300x300?text=Comida"
     },
     {
-        "id": "prod002",
+        "id": 2,
         "nombre": "Bebidas 🍹",
         "precio": 79.99,
-        "descripcion": "jugos, cócteles, vino, cerveza o barra libre.",
-        "stock" : 15,
         "imagen": "https://placehold.co/300x300?text=Bebidas"
     },
     {
-        "id": "prod003",
+        "id": 3,
         "nombre": "Música y entretenimiento 🎶",
         "precio": 79.99,
-        "descripcion": "DJ, banda en vivo, karaoke o pista de baile.",
-        "stock" : 15,
         "imagen": "https://placehold.co/300x300?text=Música y entretenimiento"
     },
     {
-        "id": "prod004",
+        "id": 4,
         "nombre": "Decoración temática 🎉",
         "precio": 79.99,
-        "descripcion": "arreglos florales, luces, mantelería y ambientación según la ocasión.",
-        "stock" : 15,
         "imagen": "https://placehold.co/300x300?text=Decoración temática"
     },
     {
-        "id": "prod005",
+        "id": 5,
         "nombre": "Fotografía y video 📸",
         "precio": 79.99,
-        "descripcion": "para registrar recuerdos del evento.",
-        "stock" : 15,
         "imagen": "https://placehold.co/300x300?text=Fotografía y video"
     },
     {
-        "id": "prod006",
+        "id": 6,
         "nombre": "Espacios de interacción 🪑",
         "precio": 79.99,
-        "descripcion": "mesas, salas lounge o zonas de networking.",
-        "stock" : 15,
         "imagen": "https://placehold.co/300x300?text=Espacios de interacción"
     },
     {
-        "id": "prod007",
+        "id": 7,
         "nombre": "Actividades especiales 🎭",
         "precio": 79.99,
-        "descripcion": "rifas, concursos, juegos, presentaciones artísticas o discursos.",
-        "stock" : 15,
         "imagen": "https://placehold.co/300x300?text=Actividades especiales"
     }
 ]
+
+export default catalogo;

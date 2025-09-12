@@ -7,6 +7,9 @@ import ContenidoPrincipal from './components/ContenidoPrincipal'
 import ListaProductos from './components/ListaProductos' 
 
 import Cart from "./components/Cart";
+import Menu from "./components/Menu";
+import OrderList from "./components/OrdersList";
+import FormularioCatalogo from "./components/FormularioCatalogo";
 
 
 function App() {
@@ -14,6 +17,7 @@ function App() {
   const [activo, setActivo] = useState('activo')
 
   const [cartItems, setCartItems] = useState([]);
+  const [productoSeleccionado, setProductoSeleccionado] = useState(null);
 
   const handleAddToCart = (product) => {
     setCartItems((prevItems) => [...prevItems, product]);
@@ -28,17 +32,34 @@ function App() {
   return (
     <>
       
-      <Header setPagina={setPagina} setActivo={setActivo} activo={activo} cartItems={cartItems}/>
+      <Header
+        setPagina={setPagina}
+        setActivo={setActivo}
+        activo={activo}
+        cartItems={cartItems}
+        pagina={pagina} // 🔹 Pasamos página actual al Header
+      />
       <main>
         {pagina === "inicio" && <ContenidoPrincipal />}
         {pagina === "catalogo" && (
-          <ListaProductos onAddToCart={handleAddToCart} />
+          <ListaProductos onAddToCart={handleAddToCart} pagina={pagina}/>
         )}
         {pagina === "carrito" && (
           <Cart cartItems={cartItems} onRemoveFromCart={handleRemoveToCart} />
         )}
         {pagina === "nosotros" && <h2>Nosotros</h2>}
-        {pagina === "contacto" && <Formulario />}
+        {pagina === "reserva" && (
+          <div>
+            <h1>Sistema de Reservas</h1>
+            <Menu
+              onSelect={setProductoSeleccionado}
+              onAddToCart={handleAddToCart}
+              pagina={pagina}   // 🔹 pasar página actual
+            />
+            <FormularioCatalogo selectedProduct={productoSeleccionado} />
+            <OrderList />
+          </div>
+        )}
       </main>
 
       <Footer />

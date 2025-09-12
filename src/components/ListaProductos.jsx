@@ -1,18 +1,19 @@
 import React from 'react';
-import productos from '../data/catalogo.json';
+import catalogos from '../data/catalogo.json';
 import CardProducto from './CardProducto';
 import "../components/css/card.css"
 
-const ListaProductos = ({ onAddToCart }) => {
+const ListaProductos = ({ onAddToCart, pagina}) => {
   return (
     <div className="producto-list-container">
       <h2 className="products-heading">Nuestros Productos</h2>
       <div className="products-grid contenedor">
-        {productos.map((producto) => (
+        {catalogos.map((producto) => (
           <CardProducto
             key={producto.id}
             producto={producto}   
             onAddToCart={onAddToCart}
+             pagina={pagina}
           />
 
         ))}

@@ -1,6 +1,6 @@
 import React from 'react';
 
-const CardProducto = ({ producto, onAddToCart }) => {
+const CardProducto = ({ producto, onAddToCart, pagina,  onSelect }) => {
   return (
     <div className="product-card">
       <img
@@ -15,12 +15,20 @@ const CardProducto = ({ producto, onAddToCart }) => {
           <span className="product-card-price">
             ${producto.precio.toFixed(2)}
           </span>
-          <button
-            onClick={() => onAddToCart(producto)}
-            className="add-to-cart-button"
-          >
-            Añadir al Carrito
-          </button>
+          {/* Solo mostramos el botón "Seleccionar" si NO estamos en catálogo */}
+          {pagina !== "catalogo" && (
+            <button onClick={() => onSelect(producto)}>Seleccionar</button>
+          )}
+
+          {/* Solo mostramos el botón "Añadir al Carrito" si NO estamos en reserva */}
+          {pagina !== "reserva" && (
+            <button
+              onClick={() => onAddToCart(producto)}
+              className="add-to-cart-button"
+            >
+              Añadir al Carrito
+            </button>
+          )}
         </div>
       </div>
     </div>
